@@ -6,4 +6,4 @@
 - [ ] extensible affix definition
 - [ ] stub type annotation
 - [ ] stub destructure op
-
+- [ ] latex
