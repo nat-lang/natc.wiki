@@ -10,3 +10,4 @@
 - [ ] string api
 - [ ] interpolation
 - [ ] latex
+- [ ] run valgrind in ci
