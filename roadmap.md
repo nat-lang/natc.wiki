@@ -1,13 +1,14 @@
 
 - [ ] expand set api
-  - [x] subset(eq) [#2](pull/2)
-  - [x] supset(eq) [#2](https://github.com/nat-lang/natc/pull/2)
-  - [x] equality [#2](https://github.com/nat-lang/natc/pull/2)
+  - [x] subset(eq) ([#2](pull/2))
+  - [x] supset(eq) ([#2](pull/2))
+  - [x] equality ([#2](pull/2))
   - [ ] union
   - [ ] intersection
   - [ ] complement
   - [ ] powerset
-- [ ] extensible hash functions ([#2])
+- [x] extensible hash functions ([#2](pull/2))
+- [x] separate instructions for subscript assignment and access (([#2](pull/2)))
 - [ ] increase instruction size from 8 to 16 bit
 - [ ] set comprehensions
 - [ ] extensible affix definition
