@@ -1,6 +1,13 @@
 
 - [ ] expand set api
-- [ ] extensible hash functions
+  - [x] subset(eq) ([#2])
+  - [x] supset(eq) ([#2])
+  - [x] equality ([#2])
+  - [ ] union
+  - [ ] intersection
+  - [ ] complement
+  - [ ] powerset
+- [ ] extensible hash functions ([#2])
 - [ ] increase instruction size from 8 to 16 bit
 - [ ] set comprehensions
 - [ ] extensible affix definition
