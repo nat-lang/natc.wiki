@@ -8,7 +8,7 @@
   - [ ] complement
   - [ ] powerset
 - [x] extensible hash functions ([#2](pull/2))
-- [x] separate instructions for subscript assignment and access (([#2](pull/2)))
+- [x] separate instructions for subscript assignment and access ([#2](pull/2))
 - [ ] increase instruction size from 8 to 16 bit
 - [ ] set comprehensions
 - [ ] extensible affix definition
