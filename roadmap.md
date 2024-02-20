@@ -1,6 +1,6 @@
 
 - [ ] expand set api
-  - [x] subset(eq) ([#2])
+  - [x] subset(eq) ([#2](https://github.com/nat-lang/natc/pull/2)
   - [x] supset(eq) ([#2])
   - [x] equality ([#2])
   - [ ] union
