@@ -1,4 +1,5 @@
-
+- [ ] set comprehensions
+- [ ] increase instruction size from 8 to 16 bit
 - [ ] expand set api
   - [x] subset(eq) ([#2](pull/2))
   - [x] supset(eq) ([#2](pull/2))
@@ -9,9 +10,9 @@
   - [ ] powerset
 - [x] extensible hash functions ([#2](pull/2))
 - [x] separate instructions for subscript assignment and access ([#2](pull/2))
-- [ ] increase instruction size from 8 to 16 bit
-- [ ] set comprehensions
 - [ ] extensible affix definition
+- [ ] give primitive values classes
+- [ ] move arithmetic operations into core, rm instructions
 - [ ] stub type annotation
 - [ ] stub destructure op
 - [ ] first class binders and blocks
