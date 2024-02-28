@@ -1,14 +1,14 @@
-- [ ] set comprehensions
+- [x] set comprehensions ([#4](pull/4))
 - [ ] increase instruction size from 8 to 16 bit
 - [ ] expand set api
   - [x] subset(eq) ([#2](pull/2))
   - [x] supset(eq) ([#2](pull/2))
   - [x] equality ([#2](pull/2))
-  - [ ] union
-  - [ ] intersection
-  - [ ] complement
+  - [x] union ([#4](pull/4))
+  - [x] intersection ([#4](pull/4))
+  - [x] complement ([#4](pull/4))
   - [ ] powerset
-- [x] extensible hash functions ([#2](pull/2))
+- [x] extensible hash functions ([#2](pull/2)) / ([#4](pull/4))
 - [x] move subscript assignment and access from core defs into vm loop ([#2](pull/2))
 - [ ] revise iteration protocol
 - [ ] extensible affix definition
@@ -21,3 +21,4 @@
 - [ ] interpolation
 - [ ] latex
 - [ ] run valgrind in ci
+  - [ ] fix the memory leaks
