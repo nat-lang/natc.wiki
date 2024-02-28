@@ -8,7 +8,7 @@
   - [x] intersection ([#4](pull/4))
   - [x] complement ([#4](pull/4))
   - [ ] powerset
-- [x] extensible hash functions ([#2](pull/2)) / ([#4](pull/4))
+- [x] extensible hash functions ([#2](pull/2) / [#4](pull/4))
 - [x] move subscript assignment and access from core defs into vm loop ([#2](pull/2))
 - [ ] revise iteration protocol
 - [ ] extensible affix definition
