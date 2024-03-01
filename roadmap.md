@@ -14,6 +14,7 @@
 - [ ] extensible affix definition
 - [ ] give primitive values classes
 - [ ] move arithmetic operations into core, rm instructions
+- [ ] ternary expression
 - [ ] stub type annotation
 - [ ] stub destructure op
 - [ ] first class binders and blocks
@@ -22,3 +23,4 @@
 - [ ] latex
 - [ ] run valgrind in ci
   - [ ] fix the memory leaks
+- [ ] make semicolons optional
