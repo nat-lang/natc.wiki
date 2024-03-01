@@ -10,7 +10,7 @@
   - [x] powerset ([#5](pull/5))
 - [x] extensible hash functions ([#2](pull/2) / [#4](pull/4) / [#5](pull/5))
 - [x] move subscript assignment and access from core defs into vm loop ([#2](pull/2))
-- [ ] revise iteration protocol
+- [x] revise iteration protocol ([#6](pull/6))
 - [ ] extensible affix definition
 - [ ] give primitive values classes
 - [ ] move arithmetic operations into core, rm instructions
