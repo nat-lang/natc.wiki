@@ -1,5 +1,5 @@
 - [x] set comprehensions ([#4](pull/4))
-- [ ] increase instruction size from 8 to 16 bit
+- [ ] increase constant size from 8 to 16 bit
 - [x] expand set api
   - [x] subset(eq) ([#2](pull/2))
   - [x] supset(eq) ([#2](pull/2))
