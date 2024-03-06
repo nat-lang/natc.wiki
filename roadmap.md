@@ -1,5 +1,5 @@
 - [x] set comprehensions ([#4](https://github.com/nat-lang/natc/pull/4))
-- [ ] increase constant size from 8 to 16 bit
+- [x] increase constant size from 8 to 16 bit [#8](https://github.com/nat-lang/natc/pull/8)
 - [x] expand set api
   - [x] subset(eq) ([#2](https://github.com/nat-lang/natc/pull/2))
   - [x] supset(eq) ([#2](https://github.com/nat-lang/natc/pull/2))
