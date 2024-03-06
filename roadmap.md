@@ -1,16 +1,16 @@
-- [x] set comprehensions ([#4](pull/4))
+- [x] set comprehensions ([#4](https://github.com/nat-lang/natc/pull/4))
 - [ ] increase constant size from 8 to 16 bit
 - [x] expand set api
-  - [x] subset(eq) ([#2](pull/2))
-  - [x] supset(eq) ([#2](pull/2))
-  - [x] equality ([#2](pull/2))
-  - [x] union ([#4](pull/4))
-  - [x] intersection ([#4](pull/4))
-  - [x] complement ([#4](pull/4))
+  - [x] subset(eq) ([#2](https://github.com/nat-lang/natc/pull/2))
+  - [x] supset(eq) ([#2](https://github.com/nat-lang/natc/pull/2))
+  - [x] equality ([#2](https://github.com/nat-lang/natc/pull/2))
+  - [x] union ([#4](https://github.com/nat-lang/natc/pull/4))
+  - [x] intersection ([#4](https://github.com/nat-lang/natc/pull/4))
+  - [x] complement ([#4](https://github.com/nat-lang/natc/pull/4))
   - [x] powerset ([#5](https://github.com/nat-lang/natc/pull/5))
-- [x] extensible hash functions ([#2](pull/2) / [#4](pull/4) / [#5](pull/5))
-- [x] move subscript assignment and access from core defs into vm loop ([#2](pull/2))
-- [x] revise iteration protocol ([#6](pull/6))
+- [x] extensible hash functions ([#2](https://github.com/nat-lang/natc/pull/2) / [#4](https://github.com/nat-lang/natc/pull/4) / [#5](https://github.com/nat-lang/natc/pull/5))
+- [x] move subscript assignment and access from core defs into vm loop ([#2](https://github.com/nat-lang/natc/pull/2))
+- [x] revise iteration protocol ([#6](https://github.com/nat-lang/natc/pull/6))
 - [ ] extensible affix definition
 - [ ] give primitive values classes
 - [ ] move arithmetic operations into core, rm instructions
