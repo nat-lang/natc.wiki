@@ -7,7 +7,7 @@
   - [x] union ([#4](pull/4))
   - [x] intersection ([#4](pull/4))
   - [x] complement ([#4](pull/4))
-  - [x] powerset ([#5](pull/5))
+  - [x] powerset ([#5](https://github.com/nat-lang/natc/pull/5))
 - [x] extensible hash functions ([#2](pull/2) / [#4](pull/4) / [#5](pull/5))
 - [x] move subscript assignment and access from core defs into vm loop ([#2](pull/2))
 - [x] revise iteration protocol ([#6](pull/6))
