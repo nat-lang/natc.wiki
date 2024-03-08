@@ -27,4 +27,4 @@
 - [ ] run valgrind in ci
   - [ ] fix the memory leaks
 - [ ] make semicolons optional
-- [ ] pattern matching
+- [ ] case expressions & pattern matching
