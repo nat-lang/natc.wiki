@@ -12,6 +12,8 @@
 - [x] move subscript assignment and access from core defs into vm loop ([#2](https://github.com/nat-lang/natc/pull/2))
 - [x] revise iteration protocol ([#6](https://github.com/nat-lang/natc/pull/6))
 - [ ] extensible affix definition
+  - [ ] infixes
+  - [ ] mixfixes?
 - [ ] sequence slicing
 - [ ] give primitive values classes
 - [ ] move arithmetic operations into core, rm instructions
