@@ -29,3 +29,6 @@
 - [ ] make semicolons optional
 - [ ] case expressions
 - [ ] pattern matching
+- [ ] variadic functions
+- [ ] partial evaluation
+
