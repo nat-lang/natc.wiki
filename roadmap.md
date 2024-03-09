@@ -16,7 +16,7 @@
   - [ ] mixfixes?
 - [ ] sequence slicing
 - [ ] give primitive values classes
-- [ ] move arithmetic operations into core, rm instructions
+- [ ] move arithmetic operations into core
 - [ ] ternary expression
 - [ ] stub type annotation
 - [ ] stub destructure op
