@@ -11,7 +11,7 @@
 - [x] extensible hash functions ([#2](https://github.com/nat-lang/natc/pull/2) / [#4](https://github.com/nat-lang/natc/pull/4) / [#5](https://github.com/nat-lang/natc/pull/5))
 - [x] move subscript assignment and access from core defs into vm loop ([#2](https://github.com/nat-lang/natc/pull/2))
 - [x] revise iteration protocol ([#6](https://github.com/nat-lang/natc/pull/6))
-- [ ] extensible affix definition
+- [ ] affixation
   - [x] infixes ([#9](https://github.com/nat-lang/natc/pull/9))
   - [ ] mixfixes?
 - [ ] sequence slicing
