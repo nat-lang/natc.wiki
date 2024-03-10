@@ -29,6 +29,6 @@
 - [ ] make semicolons optional
 - [ ] case expressions
 - [ ] pattern matching
-- [ ] variadic functions
+- [x] variadic functions ([#11](https://github.com/nat-lang/natc/pull/11))
 - [ ] partial evaluation
 
