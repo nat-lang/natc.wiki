@@ -13,6 +13,7 @@
 - [x] revise iteration protocol ([#6](https://github.com/nat-lang/natc/pull/6))
 - [ ] affixation
   - [x] infixes ([#9](https://github.com/nat-lang/natc/pull/9))
+  - [ ] prefixes
   - [ ] mixfixes?
 - [ ] sequence slicing
 - [ ] give primitive values classes
