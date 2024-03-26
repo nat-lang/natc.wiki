@@ -32,6 +32,10 @@
   - [ ] class declarations 
   - [ ] loops
   - [ ] imports
+  - [ ] data structures
+    - [ ] sequences
+    - [ ] maps
+    - [ ] trees
 - [ ] first class binders and blocks
 - [ ] string api
 - [ ] interpolation
