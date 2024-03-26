@@ -20,7 +20,18 @@
 - [x] move arithmetic to core ([#9](https://github.com/nat-lang/natc/pull/9))
 - [ ] ternary expression
 - [ ] stub type annotation
-- [ ] stub destructure op
+- [ ] destructuring
+  - [ ] literals
+  - [ ] locals
+  - [ ] globals
+  - [ ] applications
+  - [ ] functions
+  - [ ] invocation
+  - [ ] subscription
+  - [ ] conditionals
+  - [ ] class declarations 
+  - [ ] loops
+  - [ ] imports
 - [ ] first class binders and blocks
 - [ ] string api
 - [ ] interpolation
