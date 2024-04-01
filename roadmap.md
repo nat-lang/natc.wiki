@@ -40,8 +40,8 @@
 - [ ] string api
 - [ ] interpolation
 - [ ] latex
-- [ ] run valgrind in ci
-  - [ ] fix the memory leaks
+- [x] run valgrind in ci ([#15](https://github.com/nat-lang/natc/pull/11))
+  - [x] fix the memory leaks 
 - [ ] make semicolons optional
 - [ ] case expressions
 - [ ] pattern matching
