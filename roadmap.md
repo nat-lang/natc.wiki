@@ -19,7 +19,7 @@
 - [ ] give primitive values classes
 - [x] move arithmetic to core ([#9](https://github.com/nat-lang/natc/pull/9))
 - [ ] ternary expression
-- [ ] stub type annotation
+- [x] stub type annotation ([#19](https://github.com/nat-lang/natc/pull/19))
 - [ ] destructuring
   - [x] literals ([#16](https://github.com/nat-lang/natc/pull/16))
   - [x] locals ([#16](https://github.com/nat-lang/natc/pull/16))
