@@ -47,6 +47,6 @@
 - [ ] pattern matching
 - [x] variadic functions ([#11](https://github.com/nat-lang/natc/pull/11))
 - [ ] partial evaluation
-- [ ] short circuited booleans operators
+- [ ] short circuited boolean operators
 - [ ] denotational type system
 
