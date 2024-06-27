@@ -20,7 +20,6 @@
 - [ ] give primitive values classes
 - [x] move arithmetic to core ([#9](https://github.com/nat-lang/natc/pull/9))
 - [ ] ternary expression
-- [ ] short circuited boolean relations
 - [x] simple type annotation ([#19](https://github.com/nat-lang/natc/pull/19))
 - [ ] destructuring
   - [x] literals ([#16](https://github.com/nat-lang/natc/pull/16))
@@ -52,4 +51,5 @@
 - [ ] partial evaluation
 - [ ] short circuited boolean operators
 - [ ] denotational type system
-
+- [ ] simplify the object model
+- [ ] 
