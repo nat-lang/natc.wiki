@@ -52,4 +52,5 @@
 - [ ] short circuited boolean operators
 - [ ] denotational type system
 - [ ] simplify the object model
-- [ ] 
+- [ ] module scope
+- [ ] explicit imports
