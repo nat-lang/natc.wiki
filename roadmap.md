@@ -28,7 +28,7 @@
   - [x] globals ([#16](https://github.com/nat-lang/natc/pull/16))
   - [x] applications ([#16](https://github.com/nat-lang/natc/pull/16))
   - [x] functions ([#16](https://github.com/nat-lang/natc/pull/16))
-  - [ ] invocation
+  - [x] invocation ([#44](https://github.com/nat-lang/natc/pull/44))
   - [ ] subscription
   - [ ] conditionals
   - [ ] class declarations 
@@ -45,8 +45,8 @@
 - [x] run valgrind in ci ([#15](https://github.com/nat-lang/natc/pull/11))
   - [x] fix the memory leaks 
 - [ ] make semicolons optional
-- [ ] case expressions
-- [ ] pattern matching
+- [x] case expressions (case functions) ([#44](https://github.com/nat-lang/natc/pull/44))
+- [x] pattern matching (in function signatures) ([#44](https://github.com/nat-lang/natc/pull/44))
 - [x] variadic functions ([#11](https://github.com/nat-lang/natc/pull/11))
 - [ ] partial evaluation
 - [ ] short circuited boolean operators
