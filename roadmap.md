@@ -24,7 +24,7 @@
 - [ ] destructuring
   - [x] literals ([#16](https://github.com/nat-lang/natc/pull/16))
   - [x] locals ([#16](https://github.com/nat-lang/natc/pull/16))
-  - [ ] upvalues
+  - [x] upvalues ([#44](https://github.com/nat-lang/natc/pull/44))
   - [x] globals ([#16](https://github.com/nat-lang/natc/pull/16))
   - [x] applications ([#16](https://github.com/nat-lang/natc/pull/16))
   - [x] functions ([#16](https://github.com/nat-lang/natc/pull/16))
