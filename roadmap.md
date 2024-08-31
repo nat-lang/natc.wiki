@@ -30,7 +30,7 @@
   - [x] functions ([#16](https://github.com/nat-lang/natc/pull/16))
   - [x] invocation ([#44](https://github.com/nat-lang/natc/pull/44))
   - [ ] subscription
-  - [ ] conditionals
+  - [x] conditionals ([#50](https://github.com/nat-lang/natc/pull/50))
   - [ ] class declarations 
   - [ ] loops
   - [ ] imports
