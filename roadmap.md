@@ -15,7 +15,7 @@
   - [x] infixes ([#9](https://github.com/nat-lang/natc/pull/9))
   - [x] postfixes ([#21](https://github.com/nat-lang/natc/pull/21))
   - [ ] circumfixes?
-  - [ ] associativity
+  - [x] associativity ([#52]((https://github.com/nat-lang/natc/pull/52))
 - [ ] sequence slicing
 - [ ] give primitive values classes
 - [x] move arithmetic to core ([#9](https://github.com/nat-lang/natc/pull/9))
