@@ -49,8 +49,8 @@
 - [x] pattern matching (in function signatures) ([#44](https://github.com/nat-lang/natc/pull/44))
 - [x] variadic functions ([#11](https://github.com/nat-lang/natc/pull/11))
 - [ ] partial evaluation
-- [ ] short circuited boolean operators
-- [ ] denotational type system
+- [x] short circuited boolean operators ([#42](https://github.com/nat-lang/natc/pull/42))
+- [x] denotational type system ([#41](https://github.com/nat-lang/natc/pull/41))
 - [ ] simplify the object model
 - [ ] module scope
 - [ ] explicit imports
